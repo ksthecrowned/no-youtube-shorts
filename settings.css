@@ -1,0 +1,145 @@
+:root {
+	font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+	color: #0f172a;
+	background: #0b1324;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 16px;
+	min-width: 500px;
+	background: #0b1324;
+	color: #e2e8f0;
+}
+
+.settings {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	background: #111a2f;
+	border-radius: 12px;
+	padding: 16px;
+	border: 1px solid rgba(226, 232, 240, 0.1);
+}
+
+.settings__header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+}
+
+.settings__header h1 {
+	margin: 0;
+	font-size: 1.1rem;
+}
+
+.settings__header p {
+	margin: 4px 0 0;
+	color: #94a3b8;
+	font-size: 0.9rem;
+}
+
+.badge {
+	background: rgba(99, 102, 241, 0.18);
+	color: #c7d2fe;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 0.8rem;
+}
+
+.settings__form section {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	padding: 12px;
+	border: 1px solid rgba(148, 163, 184, 0.2);
+	border-radius: 10px;
+	background: rgba(15, 23, 42, 0.6);
+}
+
+.toggle {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	font-size: 0.95rem;
+	cursor: pointer;
+}
+
+.toggle input {
+	accent-color: #f97316;
+	width: 18px;
+	height: 18px;
+}
+
+.toggle--nested {
+	margin-left: 24px;
+}
+
+.text-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	font-size: 0.9rem;
+}
+
+.text-field textarea {
+	border-radius: 8px;
+	border: 1px solid rgba(148, 163, 184, 0.4);
+	background: rgba(15, 23, 42, 0.3);
+	color: #e2e8f0;
+	padding: 8px;
+	resize: vertical;
+	font-family: inherit;
+	font-size: 0.9rem;
+}
+
+.text-field textarea:disabled {
+	opacity: 0.5;
+}
+
+.range {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.range input[type='range'] {
+	flex: 1;
+	accent-color: #f97316;
+}
+
+.range span {
+	min-width: 60px;
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.settings__footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-top: 8px;
+}
+
+.settings__footer button {
+	background: linear-gradient(90deg, #f97316, #fb923c);
+	color: #0b1324;
+	border: none;
+	border-radius: 28px;
+	padding: 8px 28px;
+	font-size: 0.9rem;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+#settings-status {
+	font-size: 0.85rem;
+	color: #38bdf8;
+	min-height: 1em;
+}
+

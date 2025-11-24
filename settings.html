@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>No YouTube Shorts – Paramètres</title>
+	<link rel="stylesheet" href="settings.css">
+	<script src="shared-settings.js"></script>
+	<script defer src="settings.js"></script>
+</head>
+<body>
+	<main class="settings">
+		<header class="settings__header">
+			<div>
+				<h1>No YouTube Shorts</h1>
+				<p>Personnalise la manière dont les Shorts et les vidéos courtes sont gérés.</p>
+			</div>
+			<span class="badge">v1.0</span>
+		</header>
+
+		<form id="settings-form" class="settings__form">
+			<section>
+				<label class="toggle">
+					<input type="checkbox" name="blockShortsSections" checked>
+					<span>Masquer les sections Shorts YouTube</span>
+				</label>
+				<label class="toggle">
+					<input type="checkbox" name="hideShortVideoTiles" checked>
+					<span>Masquer les vignettes de vidéos ⩽ à la durée minimale</span>
+				</label>
+			</section>
+
+			<section>
+				<label for="minVideoLengthSeconds">Durée minimale autorisée (secondes)</label>
+				<div class="range">
+					<input type="range" id="minVideoLengthSeconds" name="minVideoLengthSeconds" min="10" max="300" step="5">
+					<span id="minVideoLengthSecondsValue">60 s</span>
+				</div>
+			</section>
+
+			<section>
+				<label class="toggle">
+					<input type="checkbox" name="blockPlayback" checked>
+					<span>Bloquer la lecture des vidéos plus courtes que la limite</span>
+				</label>
+
+				<label class="toggle">
+					<input type="checkbox" name="redirectShorts" checked>
+					<span>Rediriger automatiquement les pages Shorts vers la lecture classique</span>
+				</label>
+
+				<label class="toggle toggle--nested">
+					<input type="checkbox" name="showOverlayMessage" checked>
+					<span>Afficher un message sur le lecteur bloqué</span>
+				</label>
+
+				<label class="text-field">
+					Message d’overlay
+					<textarea name="overlayMessage" rows="2" maxlength="140"></textarea>
+				</label>
+			</section>
+
+			<footer class="settings__footer">
+				<button type="submit">Enregistrer</button>
+				<span id="settings-status" role="status" aria-live="polite"></span>
+			</footer>
+		</form>
+	</main>
+</body>
+</html>
+
